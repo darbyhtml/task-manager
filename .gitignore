@@ -1,0 +1,35 @@
+# База данных (создаётся автоматически при запуске)
+instance/
+*.db
+*.sqlite3
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Python кэш
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Переменные окружения (секреты)
+.env
+.env.*
+config.py
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
